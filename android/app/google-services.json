@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "703894783811",
+    "project_id": "womensafety-504f1",
+    "storage_bucket": "womensafety-504f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703894783811:android:509140ff2469de9136d1f6",
+        "android_client_info": {
+          "package_name": "com.example.safe_women"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "703894783811-qcc49enp877kvosof22kvr0am3qvbggb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGSjGJ-sFjw-Bp0m3K8NjWYGVirEe7Agw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "703894783811-qcc49enp877kvosof22kvr0am3qvbggb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "703894783811-oh8ri87ccdb3aqc1b3ka24fp9v5j0jpc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.womensafety"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703894783811:android:55f21b03698b9eea36d1f6",
+        "android_client_info": {
+          "package_name": "com.example.womensafety"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "703894783811-qcc49enp877kvosof22kvr0am3qvbggb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGSjGJ-sFjw-Bp0m3K8NjWYGVirEe7Agw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "703894783811-qcc49enp877kvosof22kvr0am3qvbggb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "703894783811-oh8ri87ccdb3aqc1b3ka24fp9v5j0jpc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.womensafety"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
